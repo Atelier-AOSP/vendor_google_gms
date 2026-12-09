@@ -38,6 +38,7 @@ _EXCLUDED_FILENAMES = {
     'ic_safety_protection.xml',
     'shortcut_base.png',
     'fingerprint_location_animation.mp4',
+    'fingerprint_sp_expressive.json',
 }
 
 

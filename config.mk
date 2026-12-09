@@ -9,13 +9,19 @@ PRODUCT_ARTIFACT_PATH_REQUIREMENT_ALLOWED_LIST += \
     system/app/GooglePrintRecommendationService/GooglePrintRecommendationService.apk \
     system/etc/default-permissions/default-permissions_googleprintrecommendationservice.xml \
     system/etc/permissions/privapp-permissions-google.xml \
-    system/etc/sysconfig/preinstalled-packages-generic-system-google.xml \
+    system/etc/sysconfig/preinstalled-packages-pixel-system.xml \
     system/priv-app/GooglePackageInstaller/GooglePackageInstaller.apk \
     system/priv-app/TagGoogle/TagGoogle.apk
 
 # AOJ configuration
 PRODUCT_PRODUCT_PROPERTIES += \
     aoj.feature.contract=true
+
+# Binary transparency
+PRODUCT_PRODUCT_PROPERTIES += \
+    android.transparency.enabled=true \
+    android.transparency.prevalence_url=androidbinarytransparency.googleapis.com \
+    android.transparency.roots_url=https://android.googleapis.com/attestation/root
 
 # CarrierSetup configuration
 PRODUCT_PRODUCT_PROPERTIES += \
@@ -55,18 +61,22 @@ PRODUCT_PRODUCT_PROPERTIES += \
 
 # SUW configuration
 PRODUCT_PRODUCT_PROPERTIES += \
-    com.google.android.setupwizard.complianceDate=2025-04-09 \
+    com.google.android.setupwizard.complianceDate=2026-04-01 \
     ro.setupwizard.esim_cid_ignore=00000001 \
     setupwizard.feature.baseline_setupwizard_enabled=true \
     setupwizard.feature.default_locale_enhancement_enabled=true \
     setupwizard.feature.device_info_icon_enabled=true \
+    setupwizard.feature.enable_delightful_setup=true \
     setupwizard.feature.enable_parental_notice_activity=true \
     setupwizard.feature.enable_parental_setup=true \
     setupwizard.feature.enable_quick_start_flow=true \
     setupwizard.feature.enable_restore_anytime=true \
+    setupwizard.feature.enable_setup_companion=true \
     setupwizard.feature.is_suw_onboarding_contract_enabled=true \
     setupwizard.feature.joined_up_loading=true \
     setupwizard.feature.locale_agnostic_enabled=true \
+    setupwizard.feature.multiworker=true \
+    setupwizard.feature.one_tap_enabled=true \
     setupwizard.feature.osmigration=true \
     setupwizard.feature.provisioning_profile_mode=true \
     setupwizard.feature.show_digital_warranty=true \
